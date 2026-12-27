@@ -8,4 +8,4 @@ I'm a networking student building practical skills in Cisco networking, and I'm 
 
 My hands-on lab projects are in [cisco-networking-labs](https://github.com/gladoscb/cisco-networking-labs). The main project is a two-site library network with VLANs, VoIP, DNS, e-mail, FTP and a site-to-site VPN.
 
-**Contact:** luisfelipe115norte@gmail.com · www.linkedin.com/in/luis-rodrigues-422480425
+**Contact:** luisfelipe115norte@gmail.com · linkedin.com/in/luis-rodrigues-422480425
